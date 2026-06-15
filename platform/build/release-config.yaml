@@ -1,0 +1,4 @@
+version: "1.0.0"
+extension_name: "ai-email-summarizer"
+dist_dir: "platform/dist"
+archive_prefix: "email-summarizer-extension"

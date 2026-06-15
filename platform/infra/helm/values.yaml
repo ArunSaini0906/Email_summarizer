@@ -1,0 +1,18 @@
+replicaCount: 2
+
+image:
+  repository: email-summarizer
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+redis:
+  enabled: true
+
+env:
+  APP_ENV: production
+  RATE_LIMIT_REQUESTS_PER_MINUTE: "30"
+  REQUEST_TIMEOUT_SECONDS: "45"

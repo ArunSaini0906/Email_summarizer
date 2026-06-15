@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Email Summarizer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup-shell">
+    <main class="popup-card">
+      <header class="popup-header">
+        <div>
+          <p class="eyebrow">Enterprise AI</p>
+          <h1>Email Summarizer</h1>
+        </div>
+        <button id="themeToggle" class="ghost-button" type="button" aria-label="Toggle theme">Theme</button>
+      </header>
+
+      <section class="popup-section">
+        <label for="apiBaseUrl">Backend URL</label>
+        <input id="apiBaseUrl" type="url" placeholder="http://localhost:8000" />
+      </section>
+
+      <section class="popup-section">
+        <label for="apiKey">API Key</label>
+        <input id="apiKey" type="password" placeholder="X-API-Key" />
+      </section>
+
+      <section class="popup-section">
+        <button id="summarizeCurrent" class="primary-button" type="button">Summarize Current Email</button>
+        <button id="refreshSummary" class="secondary-button" type="button">Regenerate Summary</button>
+      </section>
+
+      <section class="popup-section summary-section">
+        <div id="loadingIndicator" class="loading-indicator hidden"></div>
+        <p id="summaryStatus" class="summary-status">Waiting for email content.</p>
+        <pre id="summaryOutput" class="summary-output" aria-live="polite"></pre>
+      </section>
+
+      <section class="popup-section footer-actions">
+        <button id="copySummary" class="ghost-button" type="button">Copy</button>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
